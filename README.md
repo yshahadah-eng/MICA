@@ -1,0 +1,2 @@
+# MICA
+Inspiration for individuals 
